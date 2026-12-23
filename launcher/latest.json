@@ -1,0 +1,11 @@
+{
+    "version":  "0.1.0",
+    "notes":  "Primeira versão do launcher. / First launcher version.",
+    "pub_date":  "2026-12-23T19:05:22Z",
+    "platforms":  {
+                      "windows-x86_64":  {
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU1l4TE41UXNPblV0cENHTTBzY2dTSXd4bkxXeFVxajZUTkJqbE8zSjNXSEgrSnI2RFVGbGlzazRSdkRNRVZFNWdpL2VVUWZCc2w5UmxlbGh1bVpxMVFvPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDUyNzExCWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuMF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjAKQXlnWXI1MkRnQ0NuSW9IZ1pOdm9UWDVTbU9waE81VWJFRVgyc1A5NTFLZjdtYkRKUDJJRjZrUk1kVGdwalQ5YXpwR21vSUx3RS9ucHJ6NCtuNTFYQ3c9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.0/LostWorldsLegendsLauncher_0.1.0_20261223210518_setup.exe"
+                                         }
+                  }
+}
