@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.2",
-    "notes":  "O launcher agora mostra se o servidor está mesmo aberto. / The launcher now shows whether the server is really open.",
-    "pub_date":  "2026-12-24T00:26:50Z",
+    "version":  "0.1.3",
+    "notes":  "Novo ícone: o mascote do Lost Worlds Legends. / New icon: the Lost Worlds Legends mascot.",
+    "pub_date":  "2026-12-24T04:16:11Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU2RVS1VNaEd2cVpjV05RRXJqeUkwMUNSZGg3RnlOTjlKc3hoQ2laM0JBcVFaUnlicWo0a3ZqTFVEWkNDOXEwQXdncGlxTkxMNjEzUU5ER2d5VWQ2UFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyMDAzCWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKTE9tNG5XdmlNOCtSeXp6Zi90NjdqRlBxcnpSMFdFbnQ3cFQ3TmEvZjMrU29zMExzc1ZKZDJGL2pZVEFRWDhmUnZjU25ZMWp0VlMzUW1JRkJBcnRMQmc9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.2/LostWorldsLegendsLauncher_0.1.2_20261224022644_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU1Uva0xrRDhOY1pjdDV1ak5FYUhMcElwSWc0eTlVcGIwMDE1dndRanRtbzF2Qjk2VE11ZTNYdjVzWW9zbFA0Z01GbERrbjByNloxellCKzdoMVZGQkFzPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDg1NzYzCWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuM194NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjMKMHVDb3B4ek82ZjlJbVd3QWJ5OWMzRFZ6L3M1ZXliWjh1MUliS1o0YVNNQi9renFhQndObkE5bGpzTENOL05hZkNySjhJdTc4Y3hFWFNMc01ONTZ0Qmc9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.3/LostWorldsLegendsLauncher_0.1.3_20261224061605_setup.exe"
                                          }
                   }
 }
