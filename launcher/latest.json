@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.1",
-    "notes":  "Ícone do jogo no instalador e no launcher; classificação 14+. / Game icon on the installer and launcher; rated 14+.",
-    "pub_date":  "2026-12-23T19:36:59Z",
+    "version":  "0.1.2",
+    "notes":  "O launcher agora mostra se o servidor está mesmo aberto. / The launcher now shows whether the server is really open.",
+    "pub_date":  "2026-12-24T00:26:50Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU2I2dWxkY1RQeVMzUTAwWThVbVpLS3lxYmV1bXp2VHRhWUVxbS9NZVNCV3NFZThVUWkzdFpFZGRIdCt0OXY4d0NJVjIxRnRoYU4yb3RlOWVPdldibGcwPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDU0NjEzCWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuMV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjEKTnBuUDV4SFBkS09LZnFHZjAxY2dwZXVzbHQxaGtULzZXditwRGJnRisrdVBBVHFBMUxkNjBteFFSUGlJUjNTeVAxMkJhZ3Y5aDJPby83YThQcFBVRFE9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.1/LostWorldsLegendsLauncher_0.1.1_20261223213654_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU2RVS1VNaEd2cVpjV05RRXJqeUkwMUNSZGg3RnlOTjlKc3hoQ2laM0JBcVFaUnlicWo0a3ZqTFVEWkNDOXEwQXdncGlxTkxMNjEzUU5ER2d5VWQ2UFFFPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MDcyMDAzCWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuMl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjIKTE9tNG5XdmlNOCtSeXp6Zi90NjdqRlBxcnpSMFdFbnQ3cFQ3TmEvZjMrU29zMExzc1ZKZDJGL2pZVEFRWDhmUnZjU25ZMWp0VlMzUW1JRkJBcnRMQmc9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.2/LostWorldsLegendsLauncher_0.1.2_20261224022644_setup.exe"
                                          }
                   }
 }
