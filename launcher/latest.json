@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.4",
-    "notes":  "Imagens novas dos personagens",
-    "pub_date":  "2026-12-26T17:59:37Z",
+    "version":  "0.1.5",
+    "notes":  "Launcher em português, inglês e espanhol / in Portuguese, English and Spanish / en portugués, inglés y español",
+    "pub_date":  "2026-12-27T18:02:17Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU2ZiV3BpTWovaDgvVGhoeUE3V0M1dm9WTHVPMWVkWC9yeGNGWUZWUlY1NnBHaGVFeHgrZVk0eVM1cHdDOUxqMlhLelVkekp3dEsrOWs0MytqeWZUTVFJPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4MzA3OTY3CWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuNF94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjQKeFhhM0VWdVJwb0pxRktib3p1czdvWWduZytFbWU2ZDZ3bStLVk4zc1JubUEzd3pNek9DaXV0Z3o1WHZHaENDY0tUWnQ1VUl5SkFEZEN2Q3hHNm4rQlE9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.4/LostWorldsLegendsLauncher_0.1.4_20261226195932_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU2NMNW9PaGdUTXZkS0ticjJ2WlEwWmNnaG5wSWltTWh3NHpNTm13UThEWnhFQlkyR3RjZmFoQkxyejFTTEY4bzhOYnVIZno5TWFIOWZlbVlGUm1qYVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk0NTMwCWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKaGFrUjBuMHA4MHVZcU9mTEZ3cjY0emk5NFBQemFLMFdrRzMyMUhNUHA1MDF3V0RhOTZNallWdkNScHhZZHpYamsrZ2xHbU5nQ2k4R1RmSmVoQW1IQWc9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.5/LostWorldsLegendsLauncher_0.1.5_20261227200212_setup.exe"
                                          }
                   }
 }
