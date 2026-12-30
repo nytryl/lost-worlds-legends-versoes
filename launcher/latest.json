@@ -1,11 +1,11 @@
 {
-    "version":  "0.1.5",
-    "notes":  "Launcher em português, inglês e espanhol / in Portuguese, English and Spanish / en portugués, inglés y español",
-    "pub_date":  "2026-12-27T18:02:17Z",
+    "version":  "0.1.6",
+    "notes":  "O quadro O que há de novo não passa mais por cima do rodapé. / The What\u0027s new box no longer covers the footer. / El cuadro Novedades ya no tapa el pie de página.",
+    "pub_date":  "2026-12-30T17:03:55Z",
     "platforms":  {
                       "windows-x86_64":  {
-                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU2NMNW9PaGdUTXZkS0ticjJ2WlEwWmNnaG5wSWltTWh3NHpNTm13UThEWnhFQlkyR3RjZmFoQkxyejFTTEY4bzhOYnVIZno5TWFIOWZlbVlGUm1qYVFjPQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4Mzk0NTMwCWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuNV94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjUKaGFrUjBuMHA4MHVZcU9mTEZ3cjY0emk5NFBQemFLMFdrRzMyMUhNUHA1MDF3V0RhOTZNallWdkNScHhZZHpYamsrZ2xHbU5nQ2k4R1RmSmVoQW1IQWc9PQo=",
-                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.5/LostWorldsLegendsLauncher_0.1.5_20261227200212_setup.exe"
+                                             "signature":  "dW50cnVzdGVkIGNvbW1lbnQ6IHNpZ25hdHVyZSBmcm9tIHRhdXJpIHNlY3JldCBrZXkKUlVUR1hVb2xwSURRU1RQZkEvTEZiNVZaSU9MZDdoVmkvM2VVbkV6MFhncXFxWHkya0l0MC9mQjBhYkQvQURRb2c2MElzVDE1a2pZc1pFajBSSEtvRWkwQmhtaisvZ3duTlF3PQp0cnVzdGVkIGNvbW1lbnQ6IHRpbWVzdGFtcDoxNzk4NjUwMjI4CWZpbGU6TG9zdCBXb3JsZHMgTGVnZW5kc18wLjEuNl94NjQtc2V0dXAuZXhlCXZlcnNpb246MC4xLjYKbmlUOTZiK2ZoMHpGWER1Mzh5NUhicjJ2UW0yeDBaSnBwUXlLOXNQdkcxSXE1RWtKMmx1MDBIemhaR1lHSkljd1MvZnFXTkxHa2tlbmlBV1pnTkc1Q1E9PQo=",
+                                             "url":  "https://github.com/nytryl/lost-worlds-legends-versoes/releases/download/launcher-0.1.6/LostWorldsLegendsLauncher_0.1.6_20261230190350_setup.exe"
                                          }
                   }
 }
